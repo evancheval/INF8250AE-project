@@ -7,6 +7,6 @@ Contributors :
 - Evan CHEVALERIAS (student ID: 2552444)
 - Yann CHABANCE (student ID: 2550925)
 
-The produced notebook May be found in two different formats :
+The produced notebook may be found in two different formats :
 - Marimo: `marimo.html`
 - Jupyter Notebook: `jupyter.ipynb`
